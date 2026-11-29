@@ -1335,6 +1335,28 @@
       ],
       "group_title": "Pharmacy28 (3)",
       "source_link": "https://t.me/c/2439532388/15076"
+    },
+    "-1002439532388:15078": {
+      "bot_msg_id": 536,
+      "extra_bot_msg_ids": [],
+      "target_chat_id": -1004368835260,
+      "text": "#تسجيلات_كيمياء_صيدلية_٢",
+      "tags": [
+        "#تسجيلات_كيمياء_صيدلية_٢"
+      ],
+      "group_title": "Pharmacy28 (3)",
+      "source_link": "https://t.me/c/2439532388/15078"
+    },
+    "-1002257846174:8004": {
+      "bot_msg_id": 537,
+      "extra_bot_msg_ids": [],
+      "target_chat_id": -1004368835260,
+      "text": "#لوح_سموم\nالجلسة التاسعة(السموم المعدنية znوHgوBa)",
+      "tags": [
+        "#لوح_سموم"
+      ],
+      "group_title": "Pharmacy28 (2)",
+      "source_link": "https://t.me/c/2257846174/8004"
     }
   }
 }
